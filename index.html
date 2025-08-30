@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neha Deswal - Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scroll Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Neha Deswal</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#accomplishments">Accomplishments</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-right">
+            <h1>Hi, I’m Neha Deswal</h1>
+            <p>BTech 3rd Year Student | Aspiring Web Developer | Tech Enthusiast</p>
+            <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+        <div class="hero-img" data-aos="fade-left">
+            <img src="myphoto.jpg" alt="Neha Photo">
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" data-aos="fade-up">
+        <h2>About Me</h2>
+        <p>I am currently a 3rd-year BTech student at Amity University Haryana with a passion for web development, AI, and technology innovation. I love creating projects that not only enhance my skills but also have practical applications. My approach combines creativity with technical expertise to deliver meaningful results.</p>
+        
+        <div class="about-details">
+            <div>
+                <h3>Education</h3>
+                <ul>
+                    <li>BTech, Amity University Haryana (3rd Year)</li>
+                    <li>Relevant Courses: Web Development, Artificial Intelligence, Networking</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Experience</h3>
+                <ul>
+                    <li>Portfolio Website Project (Personal Project)</li>
+                    <li>Participation in Computer Science Workshops</li>
+                    <li>AI Lab Assignments & Mini Projects</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 data-aos="fade-up">Projects</h2>
+        <div class="project-cards">
+            <div class="project-card" data-aos="zoom-in">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio website designed to showcase my skills, projects, and accomplishments with modern UI/UX.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 data-aos="fade-up">Skills</h2>
+        <div class="skills-list">
+            <div class="skill" data-aos="fade-right">
+                <p>HTML & CSS</p>
+                <div class="skill-bar"><div class="skill-level" style="width: 95%"></div></div>
+            </div>
+            <div class="skill" data-aos="fade-right" data-aos-delay="100">
+                <p>JavaScript</p>
+                <div class="skill-bar"><div class="skill-level" style="width: 85%"></div></div>
+            </div>
+            <div class="skill" data-aos="fade-right" data-aos-delay="200">
+                <p>AI & Networking Basics</p>
+                <div class="skill-bar"><div class="skill-level" style="width: 75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accomplishments Section -->
+    <section id="accomplishments" data-aos="fade-up">
+        <h2>Accomplishments</h2>
+        <ul class="accomplishments-list">
+            <li>Successfully developed and deployed my personal Portfolio Website</li>
+            <li>Active participant in AI & CS workshops</li>
+            <li>Completed mini projects in web development and AI labs</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p>Or reach me via: <a href="mailto:nehadeswal776@gmail.com">nehadeswal776@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Neha Deswal. All Rights Reserved.</p>
+    </footer>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true
+      });
+    </script>
+
+</body>
+</html>
